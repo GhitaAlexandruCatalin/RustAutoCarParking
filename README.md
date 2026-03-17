@@ -154,11 +154,6 @@ The embedded web page includes:
 # Autonomous Parking Car
 A simple autonomous parking prototype using Raspberry Pi Pico 2W, Rust and Embassy.
 
-:::info 
-
-**Author**: Ghita Alexandru-Catalin \
-**GitHub Project Link**: https://github.com/UPB-PMRust-Students/project-GhitaAlexandruCatalin
-
 :::
 
 ## Description
@@ -249,13 +244,3 @@ The format is
 | [`panic-probe`](https://crates.io/crates/panic-probe) | Panic handler for no_std | Lightweight handler for crash diagnostics |
 | [`heapless`](https://crates.io/crates/heapless) | Heap-free data structures | Useful for HTTP response buffers and internal strings |
 | [`embassy_lab_utils`](https://github.com/UPB-PMRust/embassy-lab-utils) | Wi-Fi and network stack initialization helpers | Provides `init_wifi!()` and `init_network_stack()` macros |
-
-
-## Links
-
-<!-- Add a few links that inspired you and that you think you will use for your project -->
-
-1. [YouTube link with the working project](https://www.youtube.com/watch?v=kilFwHMVLwo)
-2. [Real life inspiration](https://newatlas.com/how-self-parking-works/46684/)
-3. [Arduino model](https://youtu.be/IpaVJD0ne1I?si=TsgtYaTl4377ByxE)
-
